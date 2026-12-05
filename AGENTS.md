@@ -10,3 +10,7 @@ Plans: https://github.com/cnewbywa/platform-plans (read-only mirror).
 ## Non-negotiables
 
 - Stays implementation-neutral: the broker is reached only through the messaging interface.
+
+## Skills
+
+- Skill stack: core, review (from `ai-skills`).
